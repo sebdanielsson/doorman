@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
-    "@hookform/resolvers": "^7.0.16",
+    "@hookform/resolvers": "^7.0.19",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
     "date-fns": "^4.4.0",
@@ -44,7 +44,7 @@
     "@types/js-cookie": "^3.0.6",
     "@types/jsdom": "^30.0.0",
     "@types/node": "^26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitest/coverage-v8": "^5.1.2",
     "baseline-browser-mapping": "^2.11.44",
@@ -61,7 +61,7 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0"
   },
   "devEngines": {
