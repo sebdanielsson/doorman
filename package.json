@@ -47,7 +47,7 @@
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitest/coverage-v8": "^5.1.2",
-    "baseline-browser-mapping": "^2.11.45",
+    "baseline-browser-mapping": "^2.11.46",
     "eslint": "^10.17.0",
     "eslint-config-next": "16.5.3",
     "jiti": "^2.7.0",
